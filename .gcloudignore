@@ -1,0 +1,5 @@
+.git
+audio_cache/
+__pycache__/
+*.md
+deploy.sh
